@@ -64,14 +64,12 @@
         {
           "target": "dmg",
           "arch": [
-            "arm64",
             "x64"
           ]
         },
         {
           "target": "zip",
           "arch": [
-            "arm64",
             "x64"
           ]
         }
@@ -79,7 +77,8 @@
       "identity": null,
       "hardenedRuntime": false,
       "gatekeeperAssess": false,
-      "artifactName": "Sekem-Farms-Mapper-${version}-${arch}.${ext}"
+      "artifactName": "Sekem-Farms-Mapper-BigSur-${version}-${arch}.${ext}",
+      "minimumSystemVersion": "11.0"
     },
     "dmg": {
       "title": "Sekem Farms Mapper ${version}"
@@ -112,7 +111,7 @@
     "autoprefixer": "^10.4.21",
     "concurrently": "^10.0.7",
     "cross-env": "^10.1.0",
-    "electron": "^45.3.4",
+    "electron": "37.10.3",
     "electron-builder": "^26.18.0",
     "esbuild": "^0.25.0",
     "tailwindcss": "^4.3.3",
